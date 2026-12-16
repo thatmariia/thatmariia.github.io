@@ -149,6 +149,7 @@
       ],
       "related": [
         "lumc-course-software-management",
+        "nrsd-2027",
         "lorentz-literature-mining-2027",
         "eubic-ms-hackathon-2027",
         "elixir-nl-symposium-2026",
@@ -680,6 +681,24 @@
   ],
   "funding": [],
   "events": [
+    {
+      "id": "nrsd-2027",
+      "title": "National Research Software Day 2027 “Better Research Software, Together”",
+      "short": "NRSD 2027",
+      "url": "https://nl-rse.org/pages/nrsd-2027",
+      "location": "Utrecht, NL",
+      "periods": [
+        {
+          "start": "2027-04",
+          "notes": [
+            "Member of the **program committee**"
+          ]
+        }
+      ],
+      "related": [
+        "lumc"
+      ]
+    },
     {
       "id": "lorentz-literature-mining-2027",
       "title": "Lorentz Center workshop: Making Literature Mining in Protein Research FAIR",

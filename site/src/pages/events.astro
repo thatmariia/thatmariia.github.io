@@ -1,11 +1,11 @@
 ---
 import EntryItem from "../components/EntryItem.astro";
 import Base from "../layouts/Base.astro";
-import { data, isUpcoming, type Entry } from "../lib/data";
+import { data, isUpcoming, upcoming, type Entry } from "../lib/data";
 
 const events = data.events as Entry[];
 const sections = [
-  { id: "upcoming", title: "Upcoming", items: events.filter(isUpcoming).reverse() },
+  { id: "upcoming", title: "Upcoming", items: upcoming },
   { id: "past", title: "Past", items: events.filter((e) => !isUpcoming(e)) },
   { id: "outreach", title: "Outreach", items: data.outreach as Entry[] },
 ].filter((s) => s.items.length);

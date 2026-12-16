@@ -1,13 +1,15 @@
 ---
+import EntryItem from "../components/EntryItem.astro";
 import WorkItem from "../components/WorkItem.astro";
 import Base from "../layouts/Base.astro";
-import { data, markup, outputSections, type Work } from "../lib/data";
+import { data, markup, outputSections, upcoming, type Entry, type Work } from "../lib/data";
 
 const recent = [data.papers, data.preprints, ...outputSections.map((s) => s.items)]
   .flat()
   .filter((w: Work) => w.status === "published")
   .sort((a: Work, b: Work) => b.year - a.year)
   .slice(0, 4) as Work[];
+const events = upcoming.length ? upcoming : (data.events as Entry[]).slice(0, 3);
 ---
 
 <Base title="Home" figures={["spiral", "game"]}>
@@ -16,5 +18,10 @@ const recent = [data.papers, data.preprints, ...outputSections.map((s) => s.item
     <h2>Recent work</h2>
     {recent.map((work) => <WorkItem work={work} />)}
     <a class="pill more" href="/outputs/">All outputs →</a>
+  </section>
+  <section class="block">
+    <h2>{upcoming.length ? "Upcoming events" : "Recent events"}</h2>
+    {events.map((entry) => <EntryItem entry={entry} />)}
+    <a class="pill more" href="/events/">All events →</a>
   </section>
 </Base>

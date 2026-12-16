@@ -18,10 +18,18 @@ export const markup = (s: string) =>
   escape(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const date = (d: string) => (d.length > 4 ? `${MONTHS[+d.slice(5) - 1]} ${d.slice(0, 4)}` : d);
+// Non-breaking spaces, so a date range only wraps after the dash.
+const date = (d: string) => (d.length > 4 ? `${MONTHS[+d.slice(5) - 1]}\u00a0${d.slice(0, 4)}` : d);
 
 export const dates = (p: Period) =>
-  !p.start ? "" : !p.end ? date(p.start) : `${date(p.start)} – ${p.end === "present" ? "now" : date(p.end)}`;
+  !p.start ? "" : !p.end ? date(p.start) : `${date(p.start)}\u00a0– ${p.end === "present" ? "now" : date(p.end)}`;
+
+/** From the start of an entry's first period to the end of its last one. */
+export const entryDates = ({ periods }: Entry) => {
+  if (periods.length === 1) return dates(periods[0]);
+  const ends = periods.map((p) => p.end ?? p.start!).sort();  // "present" sorts after any year
+  return dates({ start: periods.map((p) => p.start!).sort()[0], end: ends[ends.length - 1] });
+};
 
 export const isMe = (author: string) => data.profile.author_names.includes(author);
 
@@ -86,7 +94,7 @@ for (const [section, items] of Object.entries(data)) {
         href: `${PAGE_OF[section]}#${item.id}`,
         title,
         short: entry.short ?? title,
-        summary: [entry.title ? roles.join(", ") : "", entry.location, entry.title ? dates(entry.periods[0]) : ""]
+        summary: [entry.title ? roles.join(", ") : "", entry.location, entry.title ? entryDates(entry) : ""]
           .filter(Boolean).join(" · "),
       };
     }

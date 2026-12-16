@@ -99,9 +99,9 @@ a.pill:hover, .pill.solid, .pill[aria-current="page"] { background: var(--ink); 
 
 /* Rows: works and entries */
 
-.row { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
+.row { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
 .meta { font: 0.7rem var(--mono); font-variant-numeric: tabular-nums; color: var(--muted); padding-top: 4px; }
-.meta.inline { margin-left: 8px; }
+.meta.inline { margin-left: 8px; white-space: nowrap; }
 .venue { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
 .title { font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
 .title a { text-decoration: none; }

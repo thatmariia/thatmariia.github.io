@@ -144,6 +144,7 @@
       ],
       "related": [
         "lumc-course-software-management",
+        "elixir-nl-symposium-2026",
         "biohackathon-2026",
         "dbc-2026",
         "eccb-2026",
@@ -158,6 +159,9 @@
         "biotools-nar",
         "bidirectional-bridge",
         "software-quality-indicators-preprint",
+        "metadata-bridge",
+        "rs-tools",
+        "biotools-annotation-quality",
         "rs-repo-templates",
         "rs-files-templates",
         "diff-fuse",
@@ -167,12 +171,16 @@
         "questionnaire-report-template",
         "research-smp-knowledge-model",
         "rs-metadata",
+        "metadata-bridge-data",
+        "lumc-software-survey",
         "software-quality-indicators-data",
         "rs-suite-poster",
         "software-curation-loop-poster",
         "fair-lumc-dcc-poster",
         "dbc-2026-workshop",
         "lumc-smp-talk",
+        "rs-suite",
+        "rs-good-practices-pathways",
         "lumc-codemeta-profile"
       ]
     },
@@ -202,6 +210,7 @@
         "ddm-brain-behavior",
         "gaussquad",
         "macro-eeg-model",
+        "macro-eeg-model-data",
         "mathpsych-2024-talk"
       ]
     },
@@ -639,6 +648,33 @@
   "funding": [],
   "events": [
     {
+      "id": "elixir-nl-symposium-2026",
+      "title": "ELIXIR-NL Symposium 2026",
+      "location": "Leiden, NL",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "https://doi.org/10.5281/zenodo.24778299"
+        },
+        {
+          "label": "BioHackathon project",
+          "url": "https://github.com/elixir-europe/biohackathon-projects-2026/blob/main/20.md"
+        }
+      ],
+      "periods": [
+        {
+          "start": "2026-12",
+          "notes": [
+            "Gave a **talk** “Software Maturity Assessment and Tool Disambiguation”"
+          ]
+        }
+      ],
+      "related": [
+        "lumc",
+        "biohackathon-2026"
+      ]
+    },
+    {
       "id": "biohackathon-2026",
       "title": "BioHackathon 2026",
       "location": "Barcelona, ES",
@@ -648,6 +684,7 @@
         }
       ],
       "related": [
+        "elixir-nl-symposium-2026",
         "lumc"
       ]
     },
@@ -725,6 +762,12 @@
       "id": "elixir-nl-symposium-2025",
       "title": "ELIXIR-NL Symposium 2025",
       "location": "Amsterdam, NL",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "https://doi.org/10.5281/zenodo.20020779"
+        }
+      ],
       "periods": [
         {
           "start": "2025-12",
@@ -752,7 +795,8 @@
       "related": [
         "lumc",
         "software-curation-loop",
-        "bidirectional-bridge"
+        "bidirectional-bridge",
+        "metadata-bridge"
       ]
     },
     {
@@ -1253,7 +1297,9 @@
       "status": "in-progress",
       "related": [
         "biohackathon-2025",
-        "bidirectional-bridge"
+        "bidirectional-bridge",
+        "metadata-bridge",
+        "metadata-bridge-data"
       ]
     },
     {
@@ -1400,7 +1446,8 @@
         "uva-nunez-lab",
         "mathpsych-2024",
         "virtual-mathpsych-2024",
-        "macro-eeg-model"
+        "macro-eeg-model",
+        "macro-eeg-model-data"
       ]
     },
     {
@@ -1452,7 +1499,7 @@
       "year": 2026,
       "venue": "PsyArXiv",
       "status": "published",
-      "doi": "10.31234/osf.io/7d46a_v1",
+      "doi": "10.31234/osf.io/7d46a_v2",
       "related": [
         "uva-nunez-lab"
       ]
@@ -1481,6 +1528,7 @@
         "software-curation-loop",
         "lumc",
         "biohackathon-2025",
+        "metadata-bridge",
         "software-curation-loop-poster"
       ]
     },
@@ -1503,7 +1551,7 @@
         "D. Garijo",
         "J.M. Fernández González",
         "M. Steeghs-Turchina",
-        "A. Mihail"
+        "M. Anton"
       ],
       "year": 2025,
       "venue": "BioHackrXiv",
@@ -1516,6 +1564,86 @@
     }
   ],
   "software": [
+    {
+      "id": "metadata-bridge",
+      "title": "metadata-bridge: a bidirectional metadata bridge between registries and repositories",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Niehues",
+        "A. Mendes",
+        "O.J.R. Gustafsson",
+        "W. Baccinelli",
+        "V. Kasalica",
+        "M. Palmblad",
+        "V. Schwämmle",
+        "E. Jaaniso",
+        "S. Cox",
+        "I. Topolsky"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24595831",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/bio-tools/metadata-bridge"
+        }
+      ],
+      "related": [
+        "lumc",
+        "bidirectional-bridge",
+        "software-curation-loop",
+        "biohackathon-2025",
+        "metadata-bridge-data",
+        "rs-suite"
+      ]
+    },
+    {
+      "id": "rs-tools",
+      "title": "rs-tools: app for editing RSM schema and generating software project files",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Niehues"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24595409",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/LUMC-DCC/rs-tools"
+        }
+      ],
+      "related": [
+        "lumc",
+        "rsm-schema",
+        "rs-metadata",
+        "rs-files-templates",
+        "rs-repo-templates",
+        "rs-suite"
+      ]
+    },
+    {
+      "id": "biotools-annotation-quality",
+      "title": "Systematic Evaluation and Enhancement of bio.tools Annotation Quality",
+      "authors": [
+        "bneiG1",
+        "V. Schwämmle",
+        "M. Steeghs-Turchina"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24406736",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/bio-tools/bio.tools-annotation-quality-evaluation"
+        }
+      ],
+      "related": [
+        "lumc"
+      ]
+    },
     {
       "id": "rs-repo-templates",
       "title": "rs-repo-templates: templates for scaffolding research software repositories from RSM metadata",
@@ -1533,6 +1661,7 @@
         }
       ],
       "related": [
+        "rs-tools",
         "lumc"
       ]
     },
@@ -1553,6 +1682,7 @@
         }
       ],
       "related": [
+        "rs-tools",
         "lumc"
       ]
     },
@@ -1610,6 +1740,7 @@
         }
       ],
       "related": [
+        "rs-tools",
         "lumc"
       ]
     },
@@ -1672,6 +1803,7 @@
         }
       ],
       "related": [
+        "rs-tools",
         "lumc",
         "lumc-codemeta-profile"
       ]
@@ -1700,14 +1832,51 @@
       ],
       "year": 2024,
       "status": "published",
-      "doi": "10.5281/zenodo.13594675",
+      "doi": "10.5281/zenodo.15698316",
       "related": [
         "uva-nunez-lab",
-        "slow-wave-eeg"
+        "slow-wave-eeg",
+        "macro-eeg-model-data"
       ]
     }
   ],
   "datasets": [
+    {
+      "id": "metadata-bridge-data",
+      "title": "Metadata bridge between GitHub and bio.tools: study data",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Mendes",
+        "O.J.R. Gustafsson",
+        "W. Baccinelli",
+        "V. Kasalica",
+        "A. Niehues",
+        "M. Palmblad",
+        "V. Schwämmle"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24850805",
+      "related": [
+        "lumc",
+        "metadata-bridge",
+        "software-curation-loop"
+      ]
+    },
+    {
+      "id": "lumc-software-survey",
+      "title": "Research Software Practices & Needs @LUMC",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Niehues"
+      ],
+      "year": 2025,
+      "status": "published",
+      "doi": "10.5281/zenodo.17475775",
+      "related": [
+        "lumc"
+      ]
+    },
     {
       "id": "software-quality-indicators-data",
       "title": "Software Quality Indicators: extraction, categorisation and recommendations from canonical sources",
@@ -1727,7 +1896,7 @@
         "D. Garijo",
         "J.M. Fernández González",
         "M. Steeghs-Turchina",
-        "A. Mihail"
+        "M. Anton"
       ],
       "year": 2025,
       "status": "published",
@@ -1735,6 +1904,24 @@
       "related": [
         "lumc",
         "software-quality-indicators-preprint"
+      ]
+    },
+    {
+      "id": "macro-eeg-model-data",
+      "title": "Macro EEG model data",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "R. Srinivasan",
+        "P.L. Nunez",
+        "M.D. Nunez"
+      ],
+      "year": 2024,
+      "status": "published",
+      "doi": "10.5281/zenodo.13618328",
+      "related": [
+        "uva-nunez-lab",
+        "macro-eeg-model",
+        "slow-wave-eeg"
       ]
     }
   ],
@@ -1752,7 +1939,8 @@
       "doi": "10.5281/zenodo.23736564",
       "related": [
         "lumc",
-        "dbc-2026"
+        "dbc-2026",
+        "rs-suite"
       ]
     },
     {
@@ -1962,6 +2150,48 @@
   "reports": [],
   "publications": [
     {
+      "id": "rs-suite",
+      "title": "rs-suite: suite of research software tools developed at LUMC-DCC",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Niehues"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24595361",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://lumc-dcc.github.io/rs-suite/"
+        }
+      ],
+      "related": [
+        "rs-suite-poster",
+        "lumc",
+        "rs-guidelines",
+        "rs-tools",
+        "metadata-bridge"
+      ]
+    },
+    {
+      "id": "rs-good-practices-pathways",
+      "title": "Research Software Good Practices: Learning Pathways and Training Resource Mapping",
+      "authors": [
+        "E. Martin del Pico",
+        "M. Steeghs-Turchina",
+        "L.J. Castro",
+        "S. Di Giorgio",
+        "M. Anton",
+        "L. Portell Silva"
+      ],
+      "year": 2026,
+      "status": "published",
+      "doi": "10.5281/zenodo.24463781",
+      "related": [
+        "lumc"
+      ]
+    },
+    {
       "id": "lumc-codemeta-profile",
       "title": "LUMC CodeMeta profile",
       "authors": [
@@ -1997,6 +2227,9 @@
           "label": "Code",
           "url": "https://github.com/LUMC-DCC/rs-guidelines"
         }
+      ],
+      "related": [
+        "rs-suite"
       ]
     }
   ],

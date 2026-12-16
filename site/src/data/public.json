@@ -39,6 +39,7 @@
   },
   "education": [
     {
+      "short": "UvA BDS",
       "periods": [
         {
           "title": "Behavioral Data Science",
@@ -49,6 +50,7 @@
     },
     {
       "id": "tue",
+      "short": "TU/e Math, AI Hons & EE",
       "periods": [
         {
           "title": "Applied Mathematics",
@@ -91,6 +93,7 @@
     },
     {
       "id": "um-msp",
+      "short": "UM Physics",
       "periods": [
         {
           "title": "Natural Sciences / Physics",
@@ -104,6 +107,7 @@
       ]
     },
     {
+      "short": "SPbU Programming",
       "periods": [
         {
           "title": "Competitive Programming",
@@ -145,6 +149,8 @@
       ],
       "related": [
         "lumc-course-software-management",
+        "lorentz-literature-mining-2027",
+        "eubic-ms-hackathon-2027",
         "elixir-nl-symposium-2026",
         "biohackathon-2026",
         "dbc-2026",
@@ -674,6 +680,47 @@
   ],
   "funding": [],
   "events": [
+    {
+      "id": "lorentz-literature-mining-2027",
+      "title": "Lorentz Center workshop: Making Literature Mining in Protein Research FAIR",
+      "short": "Lorentz workshop protein literature mining 2027",
+      "location": "Leiden, NL",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://www.lorentzcenter.nl/making-literature-mining-in-protein-research-fair.html"
+        }
+      ],
+      "periods": [
+        {
+          "start": "2027-02"
+        }
+      ],
+      "related": [
+        "lumc"
+      ]
+    },
+    {
+      "id": "eubic-ms-hackathon-2027",
+      "title": "EuBIC-MS Hackathon 2027",
+      "short": "EuBIC-MS 2027",
+      "location": "Gimo, SE",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://eubic-ms.org/events/hackathon-2027/"
+        }
+      ],
+      "periods": [
+        {
+          "start": "2027-01",
+          "end": "2027-02"
+        }
+      ],
+      "related": [
+        "lumc"
+      ]
+    },
     {
       "id": "elixir-nl-symposium-2026",
       "title": "ELIXIR-NL Symposium 2026",

@@ -37,7 +37,7 @@ export function authors(list: string[]): string {
 
 export const workUrl = (w: Work) => (w.doi ? `https://doi.org/${w.doi}` : w.url);
 
-export const STATUS = { "in-progress": "In progress", submitted: "Submitted", published: "" } as const;
+export const STATUS = { "in-progress": "In progress", submitted: "Under review", published: "" } as const;
 
 /** What one item of each section is called, e.g. in cross-links. */
 export const KIND: Record<string, string> = {

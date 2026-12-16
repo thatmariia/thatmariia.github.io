@@ -25,8 +25,9 @@ WORK = fields("id", "title", "short", "authors", "year", "venue", "status", "doi
 
 PUBLIC = {
     "profile": fields("name", "headline", "bio", "author_names", "location", "walk", links=LINK),
-    # Education is shown as field names only: no institutions, levels, years or notes.
-    "education": fields("id", periods=fields("title", "start", "end")),
+    # Education is shown as field names only: no institutions (unless in
+    # the short title), levels, years or notes.
+    "education": fields("id", "short", periods=fields("title", "start", "end")),
     **{name: ENTRY for name in [
         "research", "teaching", "leadership", "service", "awards", "funding", "events", "outreach", "other",
     ]},

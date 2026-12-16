@@ -655,10 +655,6 @@
         {
           "label": "Slides",
           "url": "https://doi.org/10.5281/zenodo.24778299"
-        },
-        {
-          "label": "BioHackathon project",
-          "url": "https://github.com/elixir-europe/biohackathon-projects-2026/blob/main/20.md"
         }
       ],
       "periods": [
@@ -678,6 +674,12 @@
       "id": "biohackathon-2026",
       "title": "BioHackathon 2026",
       "location": "Barcelona, ES",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://github.com/elixir-europe/biohackathon-projects-2026/blob/main/20.md"
+        }
+      ],
       "periods": [
         {
           "start": "2026-11"

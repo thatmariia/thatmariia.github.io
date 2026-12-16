@@ -114,7 +114,7 @@ class Content(Model):
     research: list[Entry] = []
     teaching: list[Entry] = []
     leadership: list[Entry] = []
-    service: list[Entry] = []  # peer review, committees, memberships
+    service: list[Entry] = []  # committees, boards, councils, peer review
     awards: list[Entry] = []
     funding: list[Entry] = []
     events: list[Entry] = []

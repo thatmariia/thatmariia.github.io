@@ -144,7 +144,7 @@ const here = trail[trail.length - 1];
     })}
     {regions.map((p, r) => {
       const [x, y] = vertical ? at(start, band * (r + 1.5)) : at(start, band * (r + 1));
-      return vertical ? <text class="region" x={f(x)} y={f(y - 4)} text-anchor="middle">{p.title}</text> : <text class="region" x={f(x + 2)} y={f(y + 11)}>{p.title}</text>;
+      return vertical ? <text class="region narrow" x={f(x)} y={f(y - 4)} text-anchor="middle">{p.id}</text> : <text class="region" x={f(x + 2)} y={f(y + 11)}>{p.title}</text>;
     })}
     {levels.map((l) => l.lines.map((line) => <path class:list={["contour", { index: l.index }]} d={smooth(line.points, line.closed)} />))}
     <path class="trail" d={smooth(trail)} />

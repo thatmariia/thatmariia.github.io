@@ -106,7 +106,7 @@ export const isUpcoming = (e: Entry) => (e.periods[0].start ?? "") > today;
 export const pathSections = (
   [
     ["research", "Research", data.research],
-    ["teaching", "Teaching", data.teaching], ["leadership", "Leadership", data.leadership], ["service", "Service", data.service],
+    ["teaching", "Teaching", data.teaching], ["leadership", "Leadership", data.leadership], ["service", "Committees & service", data.service],
     ["funding", "Funding", data.funding], ["other", "Other", data.other],
   ] as [string, string, Entry[]][]
 ).map(([id, title, items]) => ({ id, title, items })).filter((s) => s.items.length);

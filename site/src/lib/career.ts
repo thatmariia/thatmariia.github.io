@@ -8,8 +8,9 @@ export const month = (date: string) => {
 };
 const today = new Date();
 export const now = today.getFullYear() * 12 + today.getMonth();
+/** When a period starts and ends; one that ends in the future is ongoing, so it runs until now. */
 const span = (p: Period): [number, number] =>
-  [month(p.start!), p.end === "present" ? now : p.end ? month(p.end) : month(p.start!)];
+  [month(p.start!), p.end === "present" ? now : p.end ? Math.min(month(p.end), Math.max(now, month(p.start!))) : month(p.start!)];
 
 const WORK_SECTIONS = ["papers", "preprints", "software", "datasets", "posters", "presentations", "reports", "publications", "theses"];
 export const works = WORK_SECTIONS.flatMap((kind) => ((data as any)[kind] as Work[]).map((w) => ({ ...w, kind })));

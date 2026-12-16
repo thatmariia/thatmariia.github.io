@@ -75,17 +75,14 @@
       ],
       "related": [
         "tue-teaching-assistant",
-        "hsa-confluente-edu",
         "tue-student-assistant",
-        "hsa-confluente-advisory-board",
+        "hsa-confluente",
         "tue-student-council",
-        "hsa-confluente-acquisition",
         "honors-academy-symposium-2020",
         "dutch-honours-conference-2019",
         "tue-outreach",
         "tue-university-club",
         "honors-academies-nl",
-        "hsa-confluente-financial",
         "tue-engineering-student-assistant",
         "rl-human-involvement-poster",
         "thesis-figure-ground"
@@ -149,6 +146,7 @@
       ],
       "related": [
         "lumc-course-software-management",
+        "nrsd-2027-committee",
         "nrsd-2027",
         "lorentz-literature-mining-2027",
         "eubic-ms-hackathon-2027",
@@ -411,25 +409,6 @@
       ]
     },
     {
-      "id": "hsa-confluente-edu",
-      "title": "H.S.A. Confluente",
-      "short": "Confluente Educational Committee",
-      "location": "Eindhoven, NL",
-      "periods": [
-        {
-          "title": "Educational Committee Member",
-          "start": "2019-10",
-          "end": "2020-06",
-          "notes": [
-            "Organized >10 educational activities and events (e.g., workshops, lunch lectures, personal development courses, presentations) for honors students"
-          ]
-        }
-      ],
-      "related": [
-        "tue"
-      ]
-    },
-    {
       "id": "tue-student-assistant",
       "title": "Eindhoven University of Technology",
       "short": "TU/e SA",
@@ -471,38 +450,6 @@
   ],
   "leadership": [
     {
-      "id": "hart-advisory-board",
-      "title": "Human Augmentation Research & Technology (HART)",
-      "short": "HART Advisory Board",
-      "location": "Eindhoven, NL",
-      "periods": [
-        {
-          "title": "Advisory Board Member",
-          "start": "2022-09",
-          "end": "2023-06"
-        }
-      ],
-      "related": [
-        "hart"
-      ]
-    },
-    {
-      "id": "hsa-confluente-advisory-board",
-      "title": "H.S.A. Confluente",
-      "short": "Confluente Advisory Board",
-      "location": "Eindhoven, NL",
-      "periods": [
-        {
-          "title": "Advisory Board Member",
-          "start": "2021-10",
-          "end": "2022-10"
-        }
-      ],
-      "related": [
-        "tue"
-      ]
-    },
-    {
       "id": "hbp",
       "title": "Human Brain Project (HBP)",
       "short": "HBP Representative",
@@ -539,6 +486,93 @@
       "related": [
         "hart"
       ]
+    }
+  ],
+  "service": [
+    {
+      "id": "nrsd-2027-committee",
+      "title": "National Research Software Day 2027",
+      "short": "NRSD 2027 Program Committee",
+      "url": "https://nl-rse.org/pages/nrsd-2027",
+      "location": "Utrecht, NL",
+      "periods": [
+        {
+          "title": "Program Committee Member",
+          "start": "2026-10",
+          "end": "2027-04"
+        }
+      ],
+      "related": [
+        "lumc",
+        "nrsd-2027"
+      ]
+    },
+    {
+      "id": "hart-advisory-board",
+      "title": "Human Augmentation Research & Technology (HART)",
+      "short": "HART Advisory Board",
+      "location": "Eindhoven, NL",
+      "periods": [
+        {
+          "title": "Advisory Board Member",
+          "start": "2022-09",
+          "end": "2023-06"
+        }
+      ],
+      "related": [
+        "hart"
+      ]
+    },
+    {
+      "id": "hsa-confluente",
+      "title": "H.S.A. Confluente",
+      "short": "Confluente Committees",
+      "location": "Eindhoven, NL",
+      "periods": [
+        {
+          "title": "Advisory Board Member",
+          "start": "2021-10",
+          "end": "2022-10"
+        },
+        {
+          "title": "Committee Member",
+          "unit": "Financial Committee",
+          "start": "2020-10",
+          "end": "2021-10",
+          "notes": [
+            "Provided regular feedback on the expenditures and budget management"
+          ]
+        },
+        {
+          "title": "Chair of Acquisition Committee",
+          "start": "2019-10",
+          "end": "2020-06",
+          "notes": [
+            "Managed and instructed nine honors students, established industry partnerships, and organized professional development workshops"
+          ]
+        },
+        {
+          "title": "Educational Committee Member",
+          "start": "2019-10",
+          "end": "2020-06",
+          "notes": [
+            "Organized >10 educational activities and events (e.g., workshops, lunch lectures, personal development courses, presentations) for honors students"
+          ]
+        },
+        {
+          "title": "Committee Member",
+          "unit": "PR & Lustrum Committees",
+          "start": "2019-10",
+          "end": "2020-06",
+          "notes": [
+            "Interviewed students and professors for the association magazine and redesigned event posters",
+            "Organized Lustrum activities for honors students"
+          ]
+        }
+      ],
+      "related": [
+        "tue"
+      ]
     },
     {
       "id": "tue-student-council",
@@ -559,28 +593,8 @@
       "related": [
         "tue"
       ]
-    },
-    {
-      "id": "hsa-confluente-acquisition",
-      "title": "H.S.A. Confluente",
-      "short": "Confluente Acquisition Committee",
-      "location": "Eindhoven, NL",
-      "periods": [
-        {
-          "title": "Chair of Acquisition Committee",
-          "start": "2019-10",
-          "end": "2020-06",
-          "notes": [
-            "Managed and instructed nine honors students, established industry partnerships, and organized professional development workshops"
-          ]
-        }
-      ],
-      "related": [
-        "tue"
-      ]
     }
   ],
-  "service": [],
   "awards": [
     {
       "id": "surf-luminary-award",
@@ -696,6 +710,7 @@
         }
       ],
       "related": [
+        "nrsd-2027-committee",
         "lumc"
       ]
     },
@@ -1311,36 +1326,6 @@
       ],
       "related": [
         "hart"
-      ]
-    },
-    {
-      "id": "hsa-confluente-financial",
-      "title": "H.S.A. Confluente",
-      "short": "Confluente Committees",
-      "location": "Eindhoven, NL",
-      "periods": [
-        {
-          "title": "Committee Member",
-          "unit": "Financial Committee",
-          "start": "2020-10",
-          "end": "2021-10",
-          "notes": [
-            "Provided regular feedback on the expenditures and budget management"
-          ]
-        },
-        {
-          "title": "Committee Member",
-          "unit": "PR & Lustrum Committees",
-          "start": "2019-10",
-          "end": "2020-06",
-          "notes": [
-            "Interviewed students and professors for the association magazine and redesigned event posters",
-            "Organized Lustrum activities for honors students"
-          ]
-        }
-      ],
-      "related": [
-        "tue"
       ]
     },
     {

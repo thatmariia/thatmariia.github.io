@@ -8,7 +8,7 @@ const { entry, notes = true } = Astro.props;
 <article class="row entry" id={entry.id}>
   <p class="meta">{dates(entry.periods[0])}</p>
   <div class="body">
-    <h4 class="title">{entry.title}{entry.location && <span class="place">{entry.location}</span>}</h4>
+    <h4 class="title">{entry.url ? <a href={entry.url}>{entry.title}</a> : entry.title}{entry.location && <span class="place">{entry.location}</span>}</h4>
     {entry.periods.map((period, i) => (
       <>
         {(period.title || period.unit || i > 0) && (

@@ -684,13 +684,8 @@
       "id": "lorentz-literature-mining-2027",
       "title": "Lorentz Center workshop: Making Literature Mining in Protein Research FAIR",
       "short": "Lorentz workshop protein literature mining 2027",
+      "url": "https://www.lorentzcenter.nl/making-literature-mining-in-protein-research-fair.html",
       "location": "Leiden, NL",
-      "links": [
-        {
-          "label": "Website",
-          "url": "https://www.lorentzcenter.nl/making-literature-mining-in-protein-research-fair.html"
-        }
-      ],
       "periods": [
         {
           "start": "2027-02"
@@ -704,13 +699,8 @@
       "id": "eubic-ms-hackathon-2027",
       "title": "EuBIC-MS Hackathon 2027",
       "short": "EuBIC-MS 2027",
+      "url": "https://eubic-ms.org/events/hackathon-2027/",
       "location": "Gimo, SE",
-      "links": [
-        {
-          "label": "Website",
-          "url": "https://eubic-ms.org/events/hackathon-2027/"
-        }
-      ],
       "periods": [
         {
           "start": "2027-01",
@@ -723,7 +713,9 @@
     },
     {
       "id": "elixir-nl-symposium-2026",
-      "title": "ELIXIR-NL Symposium 2026",
+      "title": "ELIXIR-NL Symposium 2026 “From FAIR Data to AI-Ready Science: Connecting Data, Workflows and People”",
+      "short": "ELIXIR-NL Symposium 2026",
+      "url": "https://www.aanmelder.nl/elixirnlsymposium2026/home",
       "location": "Leiden, NL",
       "links": [
         {
@@ -748,6 +740,7 @@
     {
       "id": "biohackathon-2026",
       "title": "BioHackathon 2026",
+      "url": "https://biohackathon-europe.org/projects/previous-biohackathons/",
       "location": "Barcelona, ES",
       "links": [
         {
@@ -770,6 +763,7 @@
       "id": "dbc-2026",
       "title": "10th Annual Danish Bioinformatics Conference 2026",
       "short": "DKBiC 2026",
+      "url": "https://eventsignup.ku.dk/10danishbioinfconference",
       "location": "Odense, DK",
       "periods": [
         {
@@ -792,6 +786,7 @@
       "id": "eccb-2026",
       "title": "European Conference on Computational Biology 2026",
       "short": "ECCB 2026",
+      "url": "https://eccb2026.org",
       "location": "Geneva, CH",
       "periods": [
         {
@@ -810,6 +805,7 @@
       "id": "elixir-all-hands-2026",
       "title": "ELIXIR All Hands 2026",
       "short": "ELIXIR AHM 2026",
+      "url": "https://elixir-events.eventscase.com/EN/ahm2026",
       "location": "Lyon, FR",
       "periods": [
         {
@@ -829,6 +825,7 @@
     {
       "id": "surf-research-day-2026",
       "title": "SURF Research Day 2026",
+      "url": "https://www.surf.nl/en/events/surf-research-day",
       "location": "Amsterdam, NL",
       "periods": [
         {
@@ -842,7 +839,9 @@
     },
     {
       "id": "elixir-nl-symposium-2025",
-      "title": "ELIXIR-NL Symposium 2025",
+      "title": "ELIXIR-NL Symposium 2025 “Data-Driven Life Science: Advancing research through data, tools and infrastructures”",
+      "short": "ELIXIR-NL Symposium 2025",
+      "url": "https://www.aanmelder.nl/elixirnlsymposium2025/home",
       "location": "Amsterdam, NL",
       "links": [
         {
@@ -865,6 +864,7 @@
     {
       "id": "biohackathon-2025",
       "title": "BioHackathon 2025",
+      "url": "https://biohackathon-europe.org/projects/previous-biohackathons/",
       "location": "Bad Saarow, DE",
       "links": [
         {
@@ -891,6 +891,7 @@
       "id": "bioinformatics-open-days-2025",
       "title": "Bioinformatics Open Days XIV Edition",
       "short": "BOD 2025",
+      "url": "https://bioinformaticsopendays.com",
       "location": "Braga, PT",
       "periods": [
         {
@@ -908,6 +909,7 @@
       "id": "fairfest-2025",
       "title": "FAIRfest 2025 (FAIR-IMPACT & FAIRCORE4EOSC)",
       "short": "FAIRfest 2025",
+      "url": "https://fair-impact.eu/events/fair-impact-events/fairfest-celebrating-advancements-fair-solutions-eosc",
       "location": "The Hague, NL",
       "periods": [
         {
@@ -925,6 +927,7 @@
     {
       "id": "mathpsych-2024",
       "title": "MathPsych/ICCM 2024",
+      "url": "https://mathpsych.org/conference/15/",
       "location": "Tilburg, NL",
       "periods": [
         {
@@ -943,6 +946,7 @@
     {
       "id": "virtual-mathpsych-2024",
       "title": "Virtual MathPsych/ICCM 2024",
+      "url": "https://mathpsych.org/conference/16/",
       "location": "Virtual",
       "periods": [
         {
@@ -981,6 +985,7 @@
       "id": "eaisi-summit-2021",
       "title": "The future impact of AI, EAISI Summit 2021",
       "short": "EAISI Summit 2021",
+      "url": "https://aisummitbrainport.nl/about",
       "location": "Eindhoven, NL",
       "periods": [
         {
@@ -1000,6 +1005,7 @@
       "id": "hbp-summit-2021",
       "title": "Human Brain Project Summit 2021",
       "short": "HBP Summit 2021",
+      "url": "https://www.humanbrainproject.eu/en/follow-hbp/news/join-us-online-for-the-8th-human-brain-project-summit/",
       "location": "Virtual",
       "periods": [
         {
@@ -1078,6 +1084,7 @@
       "id": "its-european-congress-2019",
       "title": "Intelligent Transport Systems European Congress 2019",
       "short": "ITS European Congress 2019",
+      "url": "https://2019.itseuropeancongress.com",
       "location": "Helmond, NL",
       "periods": [
         {
@@ -1113,6 +1120,7 @@
       "id": "lasers-photonics-2016",
       "title": "The 17th International Conference Laser Optics, Lasers and Photonics Congress 2016",
       "short": "ICLO 2016",
+      "url": "https://laseroptics.org",
       "location": "Peterhof, RU",
       "periods": [
         {
@@ -1132,6 +1140,7 @@
       "id": "spb-open-2016",
       "title": "3rd International School and Conference “Saint Petersburg OPEN 2016” on Optoelectronics, Photonics, Engineering and Nanostructures",
       "short": "SPbOPEN 2016",
+      "url": "https://spb.hse.ru/spbopen/eng",
       "location": "St-Petersburg, RU",
       "periods": [
         {

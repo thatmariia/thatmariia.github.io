@@ -5,7 +5,7 @@ export { data };
 
 export type Link = { label: string; url: string };
 export type Period = { title?: string; unit?: string; start?: string; end?: string; notes?: string[] };
-export type Entry = { id?: string; title?: string; short?: string; location?: string; periods: Period[]; links?: Link[]; related?: string[] };
+export type Entry = { id?: string; title?: string; short?: string; url?: string; location?: string; periods: Period[]; links?: Link[]; related?: string[] };
 export type Work = {
   id?: string; title: string; short?: string; authors: string[]; year: number; venue?: string;
   status: "in-progress" | "submitted" | "published"; doi?: string; url?: string; links?: Link[]; related?: string[];

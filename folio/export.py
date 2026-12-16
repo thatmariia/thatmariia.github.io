@@ -18,7 +18,7 @@ def fields(*names: str, **nested: dict) -> dict:
 
 LINK = fields("label", "url")
 ENTRY = fields(
-    "id", "title", "short", "location", links=LINK,
+    "id", "title", "short", "url", "location", links=LINK,
     periods=fields("title", "unit", "start", "end", "notes"),
 )
 WORK = fields("id", "title", "short", "authors", "year", "venue", "status", "doi", "url", links=LINK)

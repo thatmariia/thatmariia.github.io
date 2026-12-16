@@ -70,6 +70,7 @@ class Entry(Item):
     """An organisation or event with one or more dated periods."""
 
     title: Text
+    url: Url | None = None  # its own website; the title links there
     location: str | None = None
     periods: list[Period] = Field(min_length=1)
 

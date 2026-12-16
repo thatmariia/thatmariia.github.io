@@ -7,8 +7,8 @@ import { refs, type Link } from "../lib/data";
 interface Props { related?: string[]; links?: Link[] }
 const { related = [], links = [] } = Astro.props;
 
-const PRIORITY = ["Publication", "Preprint", "Award", "Position", "Software", "Dataset", "Presentation", "Poster", "Thesis",
-  "Report", "Website", "Teaching", "Leadership", "Funding", "Service", "Experience", "Event", "Outreach", "Education"];
+const PRIORITY = ["Paper", "Preprint", "Award", "Position", "Software", "Dataset", "Presentation", "Poster", "Thesis",
+  "Report", "Publication", "Teaching", "Leadership", "Funding", "Service", "Experience", "Event", "Outreach", "Education"];
 const rank = (id: string) => { const k = PRIORITY.indexOf(refs[id].kind); return k < 0 ? PRIORITY.length : k; };
 const when = (id: string) => dated[id]?.t ?? roleEntries.find((r) => r.id === id)?.to ?? 0;
 const long = related.length > 7;

@@ -154,6 +154,9 @@
         "biohackathon-2025",
         "bioinformatics-open-days-2025",
         "fairfest-2025",
+        "fair-maturity-model",
+        "biotools-maturity-assessment",
+        "metadata-driven-infrastructure",
         "interoperable-research-software",
         "elixir-rse-ecosystem",
         "biotools-nar",
@@ -667,7 +670,8 @@
       ],
       "related": [
         "lumc",
-        "biohackathon-2026"
+        "biohackathon-2026",
+        "biotools-maturity-assessment"
       ]
     },
     {
@@ -687,7 +691,8 @@
       ],
       "related": [
         "elixir-nl-symposium-2026",
-        "lumc"
+        "lumc",
+        "biotools-maturity-assessment"
       ]
     },
     {
@@ -724,7 +729,8 @@
         }
       ],
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1289,6 +1295,78 @@
   ],
   "papers": [
     {
+      "id": "fair-maturity-model",
+      "title": "A Multi-Modal Maturity Model for FAIR and Sustainable Life-Science Research Software",
+      "authors": [
+        "A. Mendes",
+        "H.H.D. Kerstens",
+        "T. Pronk",
+        "Y. Hendriks-Vettehen",
+        "Z. Işik",
+        "J. van der Velde",
+        "M. Minkova",
+        "A. Niehues",
+        "M. Steeghs-Turchina",
+        "V. Kasalica",
+        "W. Baccinelli",
+        "B.A. Neely",
+        "I. Janmaat",
+        "T. Abbassi-Daloii",
+        "H. Mouhib",
+        "M. Palmblad"
+      ],
+      "year": 2026,
+      "status": "in-progress",
+      "related": [
+        "lumc"
+      ]
+    },
+    {
+      "id": "biotools-maturity-assessment",
+      "title": "Automated software maturity assessment and tool disambiguation in bio.tools",
+      "authors": [
+        "A. Mendes",
+        "L. Levitsky",
+        "M. Palmblad",
+        "M. Steeghs-Turchina",
+        "V. Schwämmle",
+        "W. Baccinelli"
+      ],
+      "year": 2026,
+      "status": "in-progress",
+      "related": [
+        "lumc",
+        "biohackathon-2026",
+        "elixir-nl-symposium-2026"
+      ]
+    },
+    {
+      "id": "metadata-driven-infrastructure",
+      "title": "A metadata-driven infrastructure for the research software lifecycle",
+      "authors": [
+        "M. Steeghs-Turchina",
+        "A. Niehues",
+        "M. Palmblad"
+      ],
+      "year": 2026,
+      "status": "in-progress",
+      "related": [
+        "lumc",
+        "eccb-2026",
+        "rs-tools",
+        "rs-repo-templates",
+        "rs-files-templates",
+        "diff-fuse",
+        "rsm-schema-export-template",
+        "rsm-schema",
+        "nwo-export-template",
+        "questionnaire-report-template",
+        "research-smp-knowledge-model",
+        "rs-metadata",
+        "rs-suite"
+      ]
+    },
+    {
       "id": "software-curation-loop",
       "title": "Completing the software curation loop across registries and repositories",
       "authors": [
@@ -1326,7 +1404,7 @@
         "T. Mathes"
       ],
       "year": 2026,
-      "status": "in-progress",
+      "status": "submitted",
       "related": [
         "lumc"
       ]
@@ -1378,7 +1456,7 @@
         "J.Ll. Gelpi"
       ],
       "year": 2026,
-      "status": "in-progress",
+      "status": "submitted",
       "related": [
         "lumc"
       ]
@@ -1624,6 +1702,7 @@
       ],
       "related": [
         "lumc",
+        "metadata-driven-infrastructure",
         "rsm-schema",
         "rs-metadata",
         "rs-files-templates",
@@ -1670,7 +1749,8 @@
       ],
       "related": [
         "rs-tools",
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1691,7 +1771,8 @@
       ],
       "related": [
         "rs-tools",
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1710,7 +1791,8 @@
         }
       ],
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1724,7 +1806,8 @@
       "status": "published",
       "doi": "10.5281/zenodo.23307684",
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1749,7 +1832,8 @@
       ],
       "related": [
         "rs-tools",
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1763,7 +1847,8 @@
       "status": "published",
       "doi": "10.5281/zenodo.23306970",
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1777,7 +1862,8 @@
       "status": "published",
       "doi": "10.5281/zenodo.23306817",
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1791,7 +1877,8 @@
       "status": "published",
       "doi": "10.5281/zenodo.23306613",
       "related": [
-        "lumc"
+        "lumc",
+        "metadata-driven-infrastructure"
       ]
     },
     {
@@ -1813,6 +1900,7 @@
       "related": [
         "rs-tools",
         "lumc",
+        "metadata-driven-infrastructure",
         "lumc-codemeta-profile"
       ]
     },
@@ -2176,6 +2264,7 @@
       "related": [
         "rs-suite-poster",
         "lumc",
+        "metadata-driven-infrastructure",
         "rs-guidelines",
         "rs-tools",
         "metadata-bridge"

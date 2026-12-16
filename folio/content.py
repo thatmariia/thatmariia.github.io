@@ -32,6 +32,7 @@ class Item(Model):
     """Fields shared by every listed item."""
 
     id: Id | None = None  # needed to be linked to, or to link from
+    short: Text | None = None  # shown instead of the title where the item is linked
     related: list[Id] = []  # other items; links are shown in both directions
     links: list[Link] = []  # external pages: event site, slides, repository, ...
     web: bool = True

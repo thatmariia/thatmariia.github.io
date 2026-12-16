@@ -18,10 +18,10 @@ def fields(*names: str, **nested: dict) -> dict:
 
 LINK = fields("label", "url")
 ENTRY = fields(
-    "id", "title", "location", links=LINK,
+    "id", "title", "short", "location", links=LINK,
     periods=fields("title", "unit", "start", "end", "notes"),
 )
-WORK = fields("id", "title", "authors", "year", "venue", "status", "doi", "url", links=LINK)
+WORK = fields("id", "title", "short", "authors", "year", "venue", "status", "doi", "url", links=LINK)
 
 PUBLIC = {
     "profile": fields("name", "headline", "bio", "author_names", "location", "walk", links=LINK),
@@ -33,7 +33,7 @@ PUBLIC = {
     **{name: WORK for name in [
         "papers", "preprints", "software", "datasets", "posters", "presentations", "reports", "publications", "theses",
     ]},
-    "beyond": fields("id", "title", "note", "since", links=LINK),
+    "beyond": fields("id", "title", "short", "note", "since", links=LINK),
     "skills": fields("title", "levels"),
 }
 

@@ -39,6 +39,11 @@ def test_related_links_go_both_ways(public):
     assert software["related"] == ["eeg-paper"]
 
 
+def test_short_titles_are_exported_when_filled_in(public):
+    assert public["software"][0]["short"] == "MEM"
+    assert "short" not in public["papers"][0]
+
+
 def test_links_to_hidden_items_are_dropped():
     data = read(EXAMPLE)
     data["research"][1]["id"] = "hidden-lab"

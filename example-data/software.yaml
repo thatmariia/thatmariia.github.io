@@ -1,5 +1,6 @@
 - id: eeg-model
   title: Macro EEG model
+  short: MEM
   authors: [A. Example, B. Coauthor]
   year: 2024
   venue: Zenodo

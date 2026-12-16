@@ -110,6 +110,8 @@ export const firstSentence = (s: string) => s.split(/(?<=\.)\s/)[0].trim();
 
 const today = new Date().toISOString().slice(0, 7);
 export const isUpcoming = (e: Entry) => (e.periods[0].start ?? "") > today;
+/** Soonest first. */
+export const upcoming = (data.events as Entry[]).filter(isUpcoming).reverse();
 
 export const pathSections = (
   [

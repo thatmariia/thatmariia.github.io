@@ -1,5 +1,6 @@
 - id: eeg-paper
   title: Slow waves explained by simple models
+  short:
   authors: [A. Example, B. Coauthor]
   year: 2025
   venue: NeuroImage

@@ -5,9 +5,9 @@ export { data };
 
 export type Link = { label: string; url: string };
 export type Period = { title?: string; unit?: string; start?: string; end?: string; notes?: string[] };
-export type Entry = { id?: string; title?: string; location?: string; periods: Period[]; links?: Link[]; related?: string[] };
+export type Entry = { id?: string; title?: string; short?: string; location?: string; periods: Period[]; links?: Link[]; related?: string[] };
 export type Work = {
-  id?: string; title: string; authors: string[]; year: number; venue?: string;
+  id?: string; title: string; short?: string; authors: string[]; year: number; venue?: string;
   status: "in-progress" | "submitted" | "published"; doi?: string; url?: string; links?: Link[]; related?: string[];
 };
 
@@ -63,8 +63,8 @@ export const outputSections = ["publications", "software", "datasets", "posters"
   .map((key) => ({ id: key, title: key[0].toUpperCase() + key.slice(1), items: (data as any)[key] as Work[] }))
   .filter((s) => s.items.length);
 
-/** Every linkable item by id: its kind, title and a one-line summary for previews. */
-export const refs: Record<string, { kind: string; title: string; summary: string; href: string }> = {};
+/** Every linkable item by id: its kind, title, short title for links and a one-line summary for previews. */
+export const refs: Record<string, { kind: string; title: string; short: string; summary: string; href: string }> = {};
 for (const [section, items] of Object.entries(data)) {
   if (!(section in KIND)) continue;
   for (const item of items as (Entry | Work)[]) {
@@ -75,15 +75,17 @@ for (const [section, items] of Object.entries(data)) {
         kind: KIND[section],
         href: `${PAGE_OF[section]}#${item.id}`,
         title: item.title,
+        short: item.short ?? item.title,
         summary: [item.venue, status || item.year].filter(Boolean).join(" · "),
       };
     } else {
       const entry = item as Entry;
-      const roles = entry.periods.map((p) => p.title).filter(Boolean);
+      const roles = entry.periods.map((p) => p.title).filter(Boolean), title = entry.title ?? roles.join(", ");
       refs[item.id] = {
         kind: KIND[section],
         href: `${PAGE_OF[section]}#${item.id}`,
-        title: entry.title ?? roles.join(", "),
+        title,
+        short: entry.short ?? title,
         summary: [entry.title ? roles.join(", ") : "", entry.location, entry.title ? dates(entry.periods[0]) : ""]
           .filter(Boolean).join(" · "),
       };

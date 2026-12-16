@@ -786,6 +786,12 @@
       "id": "biohackathon-2025",
       "title": "BioHackathon 2025",
       "location": "Bad Saarow, DE",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://github.com/elixir-europe/biohackathon-projects-2025/blob/main/5.md"
+        }
+      ],
       "periods": [
         {
           "start": "2025-11",
@@ -1832,7 +1838,7 @@
         "P.L. Nunez",
         "M.D. Nunez"
       ],
-      "year": 2024,
+      "year": 2025,
       "status": "published",
       "doi": "10.5281/zenodo.15698316",
       "related": [

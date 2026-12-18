@@ -1652,7 +1652,7 @@
     {
       "id": "elixir-rse-ecosystem",
       "title": "A shared metadata commons for federated research software discovery and reuse",
-      "short": "ELIXIR RS Ecosystem",
+      "short": "ELIXIR RSEc",
       "authors": [
         "M. Anton",
         "B. Batut",
